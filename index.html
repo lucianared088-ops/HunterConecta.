@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>Hunter Conecta</title>
+
+    <link rel="stylesheet"
+    href="style.css">
+
+    <link rel="preconnect"
+    href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+    href="https://fonts.gstatic.com"
+    crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+
+        🌟 Hunter Conecta
+
+    </div>
+
+    <nav>
+
+        <a href="#inicio">Inicio</a>
+
+        <a href="#noticias">Noticias</a>
+
+        <a href="#emprendimientos">Emprendimientos</a>
+
+        <a href="#reportes">Reportes</a>
+
+        <a href="#eventos">Eventos</a>
+
+        <a href="#contacto">Contacto</a>
+
+    </nav>
+
+</header>
+
+<!-- HERO -->
+
+<section
+id="inicio"
+class="hero">
+
+    <div class="hero-texto">
+
+        <h1>
+
+            Conectando a Hunter
+
+        </h1>
+
+        <p>
+
+            Descubre noticias,
+            eventos y emprendimientos
+            en un solo lugar.
+
+        </p>
+
+        <button id="btnExplorar">
+
+            Explorar Ahora
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ESTADÍSTICAS -->
+
+<section class="estadisticas">
+
+    <div class="stat">
+
+        <h2>150+</h2>
+
+        <p>Emprendimientos</p>
+
+    </div>
+
+    <div class="stat">
+
+        <h2>80+</h2>
+
+        <p>Eventos</p>
+
+    </div>
+
+    <div class="stat">
+
+        <h2>500+</h2>
+
+        <p>Usuarios</p>
+
+    </div>
+
+</section>
+
+<!-- NOTICIAS -->
+
+<section id="noticias">
+
+    <h2 class="titulo-seccion">
+
+        📰 Noticias Destacadas
+
+    </h2>
+
+    <div class="contenedor-tarjetas">
+
+        <div class="tarjeta">
+
+            <h3>Feria de Emprendedores</h3>
+
+            <p>
+
+                Este sábado se realizará
+                una feria para promover
+                negocios locales.
+
+            </p>
+
+        </div>
+
+        <div class="tarjeta">
+
+            <h3>Campaña de Salud</h3>
+
+            <p>
+
+                Atención médica gratuita
+                para los vecinos de Hunter.
+
+            </p>
+
+        </div>
+
+        <div class="tarjeta">
+
+            <h3>Festival Cultural</h3>
+
+            <p>
+
+                Música, danza y gastronomía
+                para toda la familia.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- DESTACADO -->
+
+<section class="destacado">
+
+    <h2 class="titulo-seccion">
+
+        ⭐ Emprendimiento Destacado
+
+    </h2>
+
+    <div class="tarjeta-destacada">
+
+        <h3>Dulce Vida</h3>
+
+        <p>
+
+            Especialistas en tortas,
+            cupcakes y postres artesanales.
+
+        </p>
+
+        <button id="btnDestacado">
+        Ver Más
+        </button>
+    </div>
+
+</section>
+
+<!-- EMPRENDIMIENTOS -->
+
+<section id="emprendimientos">
+
+    <h2 class="titulo-seccion">
+
+        🛍️ Emprendimientos Locales
+
+    </h2>
+
+    <div class="formulario-publicar">
+
+        <h3>
+
+            Registrar Emprendimiento
+
+        </h3>
+
+        <input
+        type="text"
+        id="nombreNegocio"
+        placeholder="Nombre del negocio">
+
+        <textarea
+        id="descripcionNegocio"
+        placeholder="Descripción">
+        </textarea>
+
+        <input
+        type="text"
+        id="telefonoNegocio"
+        placeholder="Teléfono">
+
+        <button
+        id="publicarNegocio">
+
+            Publicar
+
+        </button>
+
+    </div>
+
+    <div
+    class="contenedor-tarjetas"
+    id="listaNegocios">
+
+        <div class="tarjeta negocio">
+
+            <i class="fa-solid fa-cake-candles icono"></i>
+
+            <h3>Dulce Vida</h3>
+
+            <p>
+
+                Tortas y postres artesanales.
+
+            </p>
+
+            <button
+            class="btn-contactar"
+            data-telefono="987654321">
+
+                Contactar
+
+            </button>
+
+        </div>
+
+        <div class="tarjeta negocio">
+
+            <i class="fa-solid fa-shirt icono"></i>
+
+            <h3>Moda Hunter</h3>
+
+            <p>
+
+                Moda para jóvenes y adultos.
+
+            </p>
+
+            <button
+            class="btn-contactar"
+            data-telefono="945678123">
+
+                Contactar
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- REPORTES -->
+
+<section id="reportes">
+
+    <h2 class="titulo-seccion">
+
+        📢 Reportes Ciudadanos
+
+    </h2>
+
+    <div class="formulario-publicar">
+
+        <h3>
+
+            Crear Reporte
+
+        </h3>
+
+        <input
+        type="text"
+        id="tituloReporte"
+        placeholder="Título">
+
+        <textarea
+        id="contenidoReporte"
+        placeholder="Describe el problema o situación">
+        </textarea>
+
+        <button
+        id="publicarReporte">
+
+            Publicar Reporte
+
+        </button>
+
+    </div>
+
+    <div
+    id="listaReportes"
+    class="contenedor-tarjetas">
+
+    </div>
+
+</section>
+
+<!-- EVENTOS -->
+
+<section id="eventos">
+
+    <h2 class="titulo-seccion">
+
+        📅 Próximos Eventos
+
+    </h2>
+
+    <div class="contenedor-tarjetas">
+
+        <div class="tarjeta">
+
+            <h3>Torneo Deportivo</h3>
+
+            <p>
+
+                Domingo - 10:00 AM
+
+            </p>
+
+        </div>
+
+        <div class="tarjeta">
+
+            <h3>Taller de Emprendimiento</h3>
+
+            <p>
+
+                Miércoles - 4:00 PM
+
+            </p>
+
+        </div>
+
+        <div class="tarjeta">
+
+            <h3>Festival Gastronómico</h3>
+
+            <p>
+
+                Sábado - 1:00 PM
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACTO -->
+
+<section id="contacto">
+
+    <h2 class="titulo-seccion">
+
+        📩 Contáctanos
+
+    </h2>
+
+    <form class="formulario">
+
+        <input
+        type="text"
+        placeholder="Nombre">
+
+        <input
+        type="email"
+        placeholder="Correo">
+
+        <textarea
+        placeholder="Escribe tu mensaje">
+        </textarea>
+
+        <button type="submit">
+
+            Enviar Mensaje
+
+        </button>
+
+    </form>
+
+</section>
+
+<!-- MODAL -->
+
+<div id="modal">
+
+    <div class="modal-contenido">
+
+        <span id="cerrarModal">
+
+            ✖
+
+        </span>
+
+        <h2>
+
+            Información de Contacto
+
+        </h2>
+
+        <p id="infoContacto">
+
+        </p>
+
+    </div>
+
+</div>
+
+<footer>
+
+    © 2026 Hunter Conecta
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
